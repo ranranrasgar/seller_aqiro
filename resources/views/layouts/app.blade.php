@@ -11,10 +11,20 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;700&display=swap" rel="stylesheet">
 
-    <link href="{{ asset('fe/css/bootstrap.min.css') }}" rel="stylesheet">
+    {{-- <link href="{{ asset('fe/css/bootstrap.min.css') }}" rel="stylesheet">
     <link href="{{ asset('fe/css/bootstrap-icons.css') }}" rel="stylesheet">
     <link href="{{ asset('fe/css/apexcharts.css') }}" rel="stylesheet">
-    <link href="{{ asset('fe/css/tooplate-mini-finance.css') }}" rel="stylesheet">
+    <link href="{{ asset('fe/css/tooplate-mini-finance.css') }}" rel="stylesheet"> --}}
+    <link href="{{ asset('fe/css/bootstrap.min.css') }}?v={{ filemtime(public_path('fe/css/bootstrap.min.css')) }}"
+        rel="stylesheet">
+    <link href="{{ asset('fe/css/bootstrap-icons.css') }}?v={{ filemtime(public_path('fe/css/bootstrap-icons.css')) }}"
+        rel="stylesheet">
+    <link href="{{ asset('fe/css/apexcharts.css') }}?v={{ filemtime(public_path('fe/css/apexcharts.css')) }}"
+        rel="stylesheet">
+    <link
+        href="{{ asset('fe/css/tooplate-mini-finance.css') }}?v={{ filemtime(public_path('fe/css/tooplate-mini-finance.css')) }}"
+        rel="stylesheet">
+
 
     {{-- @vite(['resources/css/app.css', 'resources/js/app.js']) --}}
 
