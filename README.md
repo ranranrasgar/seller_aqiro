@@ -1,7 +1,10 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> 2f730fba9b5b298c0c01c885851f93734cec0504
+=======
+>>>>>>> f76bf8e0caf698e795194145631f0a01deda802b
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -64,9 +67,15 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> f76bf8e0caf698e795194145631f0a01deda802b
 =======
 # seller_aqiro
 Aplikasi Iniventory dan Penjualan Air Minum Aqiro
 >>>>>>> 560d985642c44a5e1f926908dcb57df59d1a03e3
+<<<<<<< HEAD
 =======
 >>>>>>> 2f730fba9b5b298c0c01c885851f93734cec0504
+=======
+>>>>>>> f76bf8e0caf698e795194145631f0a01deda802b
